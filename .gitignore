@@ -1,0 +1,4 @@
+# local overrides and backups
+*.local
+*.bak
+*~

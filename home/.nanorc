@@ -1,0 +1,44 @@
+## display
+
+set linenumbers
+set stateflags
+set softwrap
+set atblanks
+set indicator
+set minibar
+set autoindent
+set nohelp
+set zap
+set jumpyscrolling
+set guidestripe 80
+
+## theme
+
+set titlecolor normal
+set numbercolor #F78,normal
+set keycolor #F9B,normal
+set statuscolor bold,#FFF,#434
+set selectedcolor #FFF,#747
+set stripecolor #F78
+set scrollercolor #F78
+
+## editing
+
+set autoindent
+set tabsize 4
+set trimblanks
+
+## search
+
+set casesensitive
+
+## remember log between sessions
+
+set historylog
+set positionlog
+
+## ctrl+s binding
+
+### ctrl+o still active
+
+bind ^S savefile main
